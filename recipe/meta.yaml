@@ -3,7 +3,7 @@
 
 package:
   name: r-clustcurv
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 055aa632b44cb2e2f79645fa29d5257c8b419e468c782c325195694f5ec728d2
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
